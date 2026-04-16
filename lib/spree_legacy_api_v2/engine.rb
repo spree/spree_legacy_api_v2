@@ -14,7 +14,7 @@ module SpreeLegacyApiV2
     # end
 
     initializer 'spree.legacy_api_v2.checking_migrations' do
-      Migrations.new(config, engine_name).check unless Rails.env.test?
+      Spree::Migrations.new(config, engine_name).check
     end
 
     class << self
